@@ -1,4 +1,4 @@
-# Hi, I'm Peter Travlos 👋
+# Hi, I'm Petros Travlos 👋
 
 Senior Payments Analyst in Athens and Computer Science student at the University of Piraeus.
 I work with payment data every day, and I'm moving into **data analysis** and **AI automation for small businesses**.
