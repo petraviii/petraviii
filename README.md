@@ -1,11 +1,11 @@
 # Petros Travlos
 
-Senior Payments Analyst in Athens and Computer Science student at the University of Piraeus. I work with payment data every day and I'm moving into data analysis and AI automation for small businesses.
+Senior Payments Analyst in Athens and Computer Science student at the University of Piraeus. I work with payment data every day and I'm building towards data analysis, machine learning and automation.
 
 - Senior Payments Analyst: I lead a payments shift, handle 400+ transactions a day and monitor RPA payment bots
 - BSc Computer Science, University of Piraeus (graduating 2027)
-- Thesis: detecting bonus abuse and fraud patterns in iGaming with data analytics (Python, pandas, unsupervised anomaly detection)
-- Currently learning SQL, dashboards and LLM-based automation
+- Thesis (in progress): Deep Learning Methodologies for User Behavior Clustering and Classification in Online Betting Platforms
+- Currently learning SQL, machine learning and LLM-based automation
 
 ## Tools
 
@@ -23,4 +23,4 @@ More data analysis and automation projects are in progress.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/peter-travlos-409b32168)
+[LinkedIn](https://www.linkedin.com/in/petros-travlos-409b32168)
